@@ -1,0 +1,5 @@
+# Ensure GitHub Linguist accurately reports Flutter / Dart language stats
+*.dart linguist-detectable=true
+*.kt linguist-detectable=true
+*.kts linguist-detectable=true
+*.nix linguist-detectable=true
